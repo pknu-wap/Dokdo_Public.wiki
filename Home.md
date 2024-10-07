@@ -6,4 +6,4 @@
 
 ***
 
-- <a href = > 💡Git Flow </a>
+- <a href = https://github.com/pknu-wap/Dokdo_Public/wiki/Git-Flow> 💡Git Flow </a>
