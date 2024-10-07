@@ -8,6 +8,6 @@
 
 - <a href = https://github.com/pknu-wap/Dokdo_Public/wiki/Git-Flow> 💡Git Flow </a>
 - <a href = https://github.com/pknu-wap/Dokdo_Public/wiki/Issue-Rule> 💡Issue Rule </a>
-- <a href = https://github.com/pknu-wap/Dokdo_Public/wiki/Issue-Rule> 💡Branch Rule </a>
-- <a href = https://github.com/pknu-wap/Dokdo_Public/wiki/Issue-Rule> 💡Commit Convention </a>
-- <a href = https://github.com/pknu-wap/Dokdo_Public/wiki/Issue-Rule> 💡PR Rule </a>
+- <a href = https://github.com/pknu-wap/Dokdo_Public/wiki/Branch-Rule> 💡Branch Rule </a>
+- <a href = https://github.com/pknu-wap/Dokdo_Public/wiki/Commit-Convention> 💡Commit Convention </a>
+- <a href = https://github.com/pknu-wap/Dokdo_Public/wiki/PR-Rule> 💡PR Rule </a>
