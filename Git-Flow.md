@@ -2,15 +2,16 @@
 
 ### 📌Git Flow 개념 설명
 - 소스코드를 관리하고 출시하기 위한 브랜치 관리 전략 중 하나이다.
-- Git Flow에서 사용하는 Branch의 종류는 5가지로 항상 유지되는 **메인 Branch(Master, Develop)** 와 일정 기간 유지되는 **보조 Branch(feature, release, hostfix)** 로 나뉜다.
+- Git Flow에서 사용하는 Branch의 종류는 5가지로 항상 유지되는 <br>**메인 Branch(Master, Develop)** 와 일정 기간 유지되는 **보조 Branch(feature, release, hostfix)** 로 나뉜다.
     - 메인 Branch
-        - Master(Main) : 제품으로 출시될 수 있는 브랜치
-        - Develop : 다음 출시 버전을 개발하는 브랜치
+        - `Master(Main)` : 제품으로 출시될 수 있는 브랜치
+        - `Develop` : 다음 출시 버전을 개발하는 브랜치
     - 보조 Branch
-        - Feature : 기능을 개발하는 브랜치
-        - Release : 이전 출시 버전을 준비하는 브랜치
-        - Hostfix : 출시 버전에서 발생한 버그를 수정하는 브랜치
+        - `Feature` : 기능을 개발하는 브랜치
+        - `Release` : 이전 출시 버전을 준비하는 브랜치
+        - `Hostfix` : 출시 버전에서 발생한 버그를 수정하는 브랜치
 
+<br>
 
 ### 📌Branch 구성
 
@@ -27,9 +28,10 @@
 
 → 위의 구성대로 main, develop, develop-FE, develop-BE 총 4개의 브랜치로 작업을 진행할 예정입니다.
 
-*Master branchm, Develop branch, Feature branch만 사용할 예정입니다.<br>
+***Master branchm, Develop branch, Feature branch**만 사용할 예정입니다.<br>
 *Release branch, Hotfix branch는 현재 사용하지 않으므로 생성하지 않았습니다.
 
+<br>
 
 ### 📌Git Flow 사용 방법 및 규칙
 ```
