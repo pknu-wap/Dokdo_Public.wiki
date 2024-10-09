@@ -1,12 +1,14 @@
 ## 🏝️독도의 섬 위키 메인페이지
-
-
 ![image](https://github.com/user-attachments/assets/351a6c30-879a-4571-804d-69c7fbeb3473)
-
 
 ***
 
-### 🐧 Git Convention
+### 🐧 Team
+- <a href = https://github.com/pknu-wap/Dokdo_Public/wiki/그라운드-룰> 📕Ground Rule </a>
+
+***
+
+### 🐬 Git Convention
 - <a href = https://github.com/pknu-wap/Dokdo_Public/wiki/Git-Flow> 💡Git Flow </a>
 - <a href = https://github.com/pknu-wap/Dokdo_Public/wiki/Issue-Rule> 💡Issue Rule </a>
 - <a href = https://github.com/pknu-wap/Dokdo_Public/wiki/Branch-Rule> 💡Branch Rule </a>
