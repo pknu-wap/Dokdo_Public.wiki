@@ -4,7 +4,7 @@
 ***
 
 ### 🐧 Team
-- <a href = https://github.com/pknu-wap/Dokdo_Public/wiki/그라운드-룰> 📕Ground Rule </a>
+- <a href = https://github.com/pknu-wap/Dokdo_Public/wiki/Ground-Rule> 📕Ground Rule </a>
 
 ***
 
