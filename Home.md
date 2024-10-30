@@ -1,5 +1,6 @@
 ## 🏝️독도의 기억 위키 메인페이지
-![image](https://github.com/user-attachments/assets/351a6c30-879a-4571-804d-69c7fbeb3473)
+![방탈출 게임 표지(배경) + 로고+ 시작 버튼](https://github.com/user-attachments/assets/43a6d766-2be9-4763-bcbf-476e70c6ae90)
+
 
 ***
 
